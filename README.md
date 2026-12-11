@@ -6,8 +6,6 @@
 
 ## Hierarki Class
 
-Hierarki class tetap dipertahankan:
-
 ```text
 Menu
 ├── Makanan
