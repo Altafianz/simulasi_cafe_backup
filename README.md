@@ -42,7 +42,7 @@ Atribut yang dipilih konsumen menggunakan enum sehingga nilainya tervalidasi dan
 | Enum | Nilai | Biaya Tambahan |
 |---|---|---|
 | `Porsi` | Kecil / Sedang / Besar | Rp0 / Rp3.000 / Rp6.000 |
-| `JenisLauk` | Telur / Tahu & tempe / Bakso & sosis / Ayam / Ikan / Daging | Rp2.000 – Rp8.000 |
+| `JenisLauk` | tidak ada / Telur / Tahu & tempe / Bakso & sosis / Ayam / Ikan / Daging | Rp0 – Rp8.000 |
 | `Topping` | Tanpa topping / Kacang / Cokelat / Keju / Oreo / Cokelat keju | Rp0 – Rp5.000 |
 | `Ukuran` | XS / S / M / L | Rp0 / Rp2.000 / Rp4.000 / Rp6.000 |
 | `TingkatPedas` | Tidak pedas / Sedang / Pedas | Rp0 / Rp1.000 / Rp2.000 |
